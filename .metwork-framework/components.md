@@ -25,7 +25,7 @@
 | [loki](https://grafana.com/oss/loki/) | 3.5.1 | logs_loki |
 | [MarkupSafe](https://pypi.org/project/MarkupSafe) | 3.0.2 | ldap |
 | [mflog](https://github.com/metwork-framework/mflog) | 0.1.1 | ldap |
-| [pyasn1](https://github.com/pyasn1/pyasn1) | 0.6.4 | ldap |
+| [pyasn1](https://github.com/pyasn1/pyasn1) | 0.6.5 | ldap |
 | [pyasn1_modules](https://github.com/pyasn1/pyasn1-modules) | 0.4.1 | ldap |
 | [pydantic-settings](https://github.com/pydantic/pydantic-settings) | 2.14.2 | ldap |
 | [pydantic](https://github.com/pydantic/pydantic) | 2.13.4 | ldap |
