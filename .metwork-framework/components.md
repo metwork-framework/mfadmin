@@ -22,6 +22,7 @@
 | [importlib-metadata](https://github.com/python/importlib_metadata) | 3.7.3 | ldap |
 | [influxdb](https://www.influxdata.com) | 1.7.9-1 | metrics |
 | [Jinja2](https://pypi.org/project/Jinja2) | 3.1.6 | ldap |
+<<<<<<< HEAD
 | [kibana](https://www.elastic.co/products/kibana) | 6.8.23 | logs |
 | [logcli](https://grafana.com/oss/loki/) | 2.2.1 | logs_loki |
 | [loki](https://grafana.com/oss/loki/) | 2.2.1 | logs_loki |
@@ -30,6 +31,14 @@
 | [openjdk](https://adoptopenjdk.net) | 11.0.5+10 | java |
 | [packaging](https://pypi.org/project/packaging) | 26.0 | ldap |
 | [pyasn1](https://github.com/pyasn1/pyasn1) | 0.6.4 | ldap |
+=======
+| [kibana](https://www.elastic.co/products/kibana) | 8.19.23 | logs |
+| [logcli](https://grafana.com/oss/loki/) | 3.5.1 | logs_loki |
+| [loki](https://grafana.com/oss/loki/) | 3.5.1 | logs_loki |
+| [MarkupSafe](https://pypi.org/project/MarkupSafe) | 3.0.2 | ldap |
+| [mflog](https://github.com/metwork-framework/mflog) | 0.1.1 | ldap |
+| [pyasn1](https://github.com/pyasn1/pyasn1) | 0.6.5 | ldap |
+>>>>>>> 6654152 (feat: bump pyasn1 from 0.6.4 to 0.6.5 (fix 4 high CVE) (#472))
 | [pyasn1_modules](https://github.com/pyasn1/pyasn1-modules) | 0.4.1 | ldap |
 | [pydantic-settings](https://github.com/pydantic/pydantic-settings) | 2.3.4 | ldap |
 | [pydantic](https://github.com/pydantic/pydantic) | 2.7.4 | ldap |
