@@ -17,16 +17,10 @@ h11==0.16.0
 idna==3.7
 importlib-metadata==3.7.3
 Jinja2==3.1.6
-<<<<<<< HEAD
 MarkupSafe==2.1.0
 mflog==0.1.0
 packaging==26.0
-pyasn1==0.6.4
-=======
-MarkupSafe==3.0.2
-mflog==0.1.1
 pyasn1==0.6.5
->>>>>>> 6654152 (feat: bump pyasn1 from 0.6.4 to 0.6.5 (fix 4 high CVE) (#472))
 pyasn1-modules==0.4.1
 pydantic==2.7.4
 pydantic-core==2.18.4
