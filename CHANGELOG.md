@@ -37,6 +37,7 @@
 - bump certifi to 2026.10.23 (fix critical GHSA-6q48-6c7w-9gw2) (#463)
 - bump filelock from 3.29.1 to 4.2.4 (fix high CVE-2026-112940) (#465)
 - bump filelock from 4.2.4 to 4.3.3 (fix 30 moderate/low CVE) (#470)
+- bump pyasn1 from 0.6.4 to 0.6.5 (fix 4 high CVE) (#472)
 
 ### Bug Fixes
 
