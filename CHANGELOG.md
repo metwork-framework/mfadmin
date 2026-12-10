@@ -1,5 +1,11 @@
 # release_2.3 CHANGELOG
 
+## [Unreleased]
+
+### New Features
+
+- bump pyasn1 from 0.6.4 to 0.6.5 (fix 4 high CVE) (#472)
+
 ## v2.3.5 (2026-10-29)
 
 ### New Features
