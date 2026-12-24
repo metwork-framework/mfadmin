@@ -29,7 +29,7 @@
 | [pyasn1_modules](https://github.com/pyasn1/pyasn1-modules) | 0.4.1 | ldap |
 | [pydantic-settings](https://github.com/pydantic/pydantic-settings) | 2.14.2 | ldap |
 | [pydantic](https://github.com/pydantic/pydantic) | 2.13.4 | ldap |
-| [pydantic_core](https://github.com/pydantic/pydantic) | 2.46.4 | ldap |
+| [pydantic_core](https://github.com/pydantic) | 2.46.4 | ldap |
 | [PyJWT](https://github.com/jpadilla/pyjwt) | 2.15.1 | ldap |
 | [python-dotenv](https://pypi.org/project/python-dotenv) | 1.2.2 | ldap |
 | [python-ldap](https://www.python-ldap.org/) | 3.4.5 | ldap |
